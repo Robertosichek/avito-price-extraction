@@ -1,0 +1,8 @@
+  NN fold 1/5
+  NN fold 2/5
+  NN fold 3/5
+  NN fold 4/5
+  NN fold 5/5
+  NN full fit
+thresholds {'Goods': 0.36, 'Transport': 0.49, 'Realty': 0.35, 'Services': 0.26}
+saved answer.csv 3349 NONE share 0.634

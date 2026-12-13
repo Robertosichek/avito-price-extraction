@@ -1,0 +1,11 @@
+# Данные соревнования (переписки) в репозиторий не входят
+data/
+*.csv
+!results/answer.csv
+
+# Служебное
+__pycache__/
+*.pyc
+*.pkl
+.venv/
+.ipynb_checkpoints/

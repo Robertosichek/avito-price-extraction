@@ -1,0 +1,9 @@
+  NN fold 1/5
+  NN fold 2/5
+  NN fold 3/5
+  NN fold 4/5
+  NN fold 5/5
+  NN full fit
+CV(train+val) macro-F1 0.8452 {'Goods': 0.9091, 'Transport': 0.9261, 'Realty': 0.8558, 'Services': 0.6898}
+top1|covered {'Goods': 0.9459, 'Transport': 0.9529, 'Realty': 0.9334, 'Services': 0.8879} mean 0.9300
+stage2 AUC   {'Goods': 0.975, 'Transport': 0.9694, 'Realty': 0.9592, 'Services': 0.9579} mean 0.9654 logloss 0.1972

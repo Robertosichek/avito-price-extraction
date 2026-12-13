@@ -1,0 +1,2 @@
+thresholds {'Goods': 0.4, 'Transport': 0.53, 'Realty': 0.41, 'Services': 0.35}
+VAL macro-F1 0.8380 {'Goods': 0.9187, 'Transport': 0.9247, 'Realty': 0.8491, 'Services': 0.6596}

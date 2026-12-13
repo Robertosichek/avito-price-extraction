@@ -1,0 +1,8 @@
+  NN fold 1/5
+  NN fold 2/5
+  NN fold 3/5
+  NN fold 4/5
+  NN fold 5/5
+  NN full fit
+thresholds {'Goods': 0.51, 'Transport': 0.5, 'Realty': 0.43, 'Services': 0.28}
+VAL macro-F1 0.8275 {'Goods': 0.9253, 'Transport': 0.9305, 'Realty': 0.8481, 'Services': 0.6061}
